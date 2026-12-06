@@ -43,26 +43,26 @@ dir.create(qc_dir, showWarnings = FALSE, recursive = TRUE)
 # are included (set include = FALSE to drop a sample).
 samples <- tibble::tribble(
   ~sample_id, ~gsm,         ~condition, ~subdir,   ~geo_title,          ~nFeature_max, ~nCount_max, ~percent.mt_max, ~include,
-  "CTRLI",    "GSM4710706", "CTRL",     "AdjNorm", "AdjNorm_TISSUE_1",   9000,          200000,      50,              TRUE,
-  "CTRLII",   "GSM4710707", "CTRL",     "AdjNorm", "AdjNorm_TISSUE_2",   9000,          250000,      75,              TRUE,
-  "CTRLIII",  "GSM4710708", "CTRL",     "AdjNorm", "AdjNorm_TISSUE_3",   7500,          300000,      75,              TRUE,
-  "T1",       "GSM4710689", "PC",       "TUMOR",   "PDAC_TISSUE_1",     10500,          150000,      75,              TRUE,
+  "CTRLI",    "GSM4710706", "CTRL",     "AdjNorm", "AdjNorm_TISSUE_1",   9000,          200000,      20,              TRUE,
+  "CTRLII",   "GSM4710707", "CTRL",     "AdjNorm", "AdjNorm_TISSUE_2",   9000,          250000,      20,              TRUE,
+  "CTRLIII",  "GSM4710708", "CTRL",     "AdjNorm", "AdjNorm_TISSUE_3",   7500,          300000,      20,              TRUE,
+  "T1",       "GSM4710689", "PC",       "TUMOR",   "PDAC_TISSUE_1",     10500,          150000,      20,              TRUE,
   "T2",       "GSM4710690", "PC",       "TUMOR",   "PDAC_TISSUE_2",      7500,           50000,      20,              TRUE,
-  "T3",       "GSM4710691", "PC",       "TUMOR",   "PDAC_TISSUE_3",      9500,          100000,      35,              TRUE,
-  "T4",       "GSM4710692", "PC",       "TUMOR",   "PDAC_TISSUE_4",     10000,          100000,      75,              TRUE,
-  "T5",       "GSM4710693", "PC",       "TUMOR",   "PDAC_TISSUE_5",      9000,          100000,      50,              TRUE,
+  "T3",       "GSM4710691", "PC",       "TUMOR",   "PDAC_TISSUE_3",      9500,          100000,      20,              TRUE,
+  "T4",       "GSM4710692", "PC",       "TUMOR",   "PDAC_TISSUE_4",     10000,          100000,      20,              TRUE,
+  "T5",       "GSM4710693", "PC",       "TUMOR",   "PDAC_TISSUE_5",      9000,          100000,      20,              TRUE,
   "T6",       "GSM4710694", "PC",       "TUMOR",   "PDAC_TISSUE_6",      9000,          100000,      20,              TRUE,
-  "T7",       "GSM4710695", "PC",       "TUMOR",   "PDAC_TISSUE_7",      9000,           70000,      50,              TRUE,
+  "T7",       "GSM4710695", "PC",       "TUMOR",   "PDAC_TISSUE_7",      9000,           70000,      20,              TRUE,
   "T8",       "GSM4710696", "PC",       "TUMOR",   "PDAC_TISSUE_8",      9000,          100000,      25,              TRUE,
   "T9",       "GSM4710697", "PC",       "TUMOR",   "PDAC_TISSUE_9",      6000,           50000,      25,              TRUE,
-  "T10",      "GSM4710698", "PC",       "TUMOR",   "PDAC_TISSUE_10",     7500,           50000,      40,              TRUE,
-  "T11",      "GSM4710699", "PC",       "TUMOR",   "PDAC_TISSUE_11A",    3000,           12000,      85,              TRUE,
-  "T12",      "GSM4710700", "PC",       "TUMOR",   "PDAC_TISSUE_11B",    9500,          200000,      75,              TRUE,
+  "T10",      "GSM4710698", "PC",       "TUMOR",   "PDAC_TISSUE_10",     7500,           50000,      20,              TRUE,
+  "T11",      "GSM4710699", "PC",       "TUMOR",   "PDAC_TISSUE_11A",    3000,           12000,      20,              TRUE,
+  "T12",      "GSM4710700", "PC",       "TUMOR",   "PDAC_TISSUE_11B",    9500,          200000,      20,              TRUE,
   "T13",      "GSM4710701", "PC",       "TUMOR",   "PDAC_TISSUE_12",     7500,           60000,      25,              TRUE,
   "T14",      "GSM4710702", "PC",       "TUMOR",   "PDAC_TISSUE_13",     7500,           60000,      25,              TRUE,
-  "T15",      "GSM4710703", "PC",       "TUMOR",   "PDAC_TISSUE_14",     5000,           50000,      60,              TRUE,
-  "T16",      "GSM4710704", "PC",       "TUMOR",   "PDAC_TISSUE_15",     9500,          125000,      35,              TRUE,
-  "T17",      "GSM4710705", "PC",       "TUMOR",   "PDAC_TISSUE_16",     8000,           50000,      30,              TRUE
+  "T15",      "GSM4710703", "PC",       "TUMOR",   "PDAC_TISSUE_14",     5000,           50000,      20,              TRUE,
+  "T16",      "GSM4710704", "PC",       "TUMOR",   "PDAC_TISSUE_15",     9500,          125000,      20,              TRUE,
+  "T17",      "GSM4710705", "PC",       "TUMOR",   "PDAC_TISSUE_16",     8000,           50000,      20,              TRUE
 )
 
 # Manual cluster-to-cell-type mapping from marker genes in the original run.

@@ -43,9 +43,9 @@ dir.create(qc_dir, showWarnings = FALSE, recursive = TRUE)
 # are included (set include = FALSE to drop a sample).
 samples <- tibble::tribble(
   ~sample_id, ~gsm,         ~condition, ~subdir,   ~geo_title,          ~nFeature_max, ~nCount_max, ~percent.mt_max, ~include,
-  "CTRLI",    "GSM4710706", "CTRL",     "AdjNorm", "AdjNorm_TISSUE_1",   9000,          200000,      20,              TRUE,
-  "CTRLII",   "GSM4710707", "CTRL",     "AdjNorm", "AdjNorm_TISSUE_2",   9000,          250000,      20,              TRUE,
-  "CTRLIII",  "GSM4710708", "CTRL",     "AdjNorm", "AdjNorm_TISSUE_3",   7500,          300000,      20,              TRUE,
+  "CTRLI",    "GSM4710706", "CTRL",     "AdjNorm", "AdjNorm_TISSUE_1",   6000,          75000,      20,              TRUE,
+  "CTRLII",   "GSM4710707", "CTRL",     "AdjNorm", "AdjNorm_TISSUE_2",   6000,          100000,      30,              TRUE,
+  "CTRLIII",  "GSM4710708", "CTRL",     "AdjNorm", "AdjNorm_TISSUE_3",   10000,          100000,      20,              TRUE,
   "T1",       "GSM4710689", "PC",       "TUMOR",   "PDAC_TISSUE_1",     10500,          150000,      20,              TRUE,
   "T2",       "GSM4710690", "PC",       "TUMOR",   "PDAC_TISSUE_2",      7500,           50000,      20,              TRUE,
   "T3",       "GSM4710691", "PC",       "TUMOR",   "PDAC_TISSUE_3",      9500,          100000,      20,              TRUE,
